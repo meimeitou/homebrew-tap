@@ -1,7 +1,7 @@
 cask "desktopfairy" do
-  version "0.7.3"
+  version "0.7.4"
   # run `shasum -a 256 DesktopFairy-<version>-arm64.dmg` after each release and update here
-  sha256 "86afe377adf310a57c55051ce438658f04db8fae5c5024e75ad2a6a60a70e90b"
+  sha256 "74cb8ad12521e1fe7b043b3660afd37d6d77b8704c6474b5201f70b028659f10"
 
   url "https://github.com/meimeitou/DesktopFairy/releases/download/v#{version}/DesktopFairy-#{version}-arm64.dmg"
   name "DesktopFairy"
